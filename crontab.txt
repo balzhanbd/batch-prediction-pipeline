@@ -1,0 +1,1 @@
+*/5 * * * * cd /Users/balzhanbatyrbaeva/Desktop/batch-prediction-pipeline && /Users/balzhanbatyrbaeva/Desktop/batch-prediction-pipeline/venv/bin/python src/batch_predict.py >> logs/cron.log 2>&1
